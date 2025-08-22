@@ -1,6 +1,8 @@
 let targetAmount = 10000; // Match the target in HTML
 let raised = 0;
 
+
+// progress update
 function updateProgress() {
 	let progress = (raised / targetAmount) * 100;
 	if (progress > 100) progress = 100;
@@ -9,6 +11,8 @@ function updateProgress() {
 	document.getElementById('progress-bar').innerText = Math.floor(progress) + '%';
 }
 
+
+// donation button responses and function
 function donate() {
 	let amountInput = document.getElementById('amount');
 	let donation = parseInt(amountInput.value, 10);
