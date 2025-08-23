@@ -47,7 +47,7 @@ nav ul li a {
 .hero {
   background:
     linear-gradient(#171717eb,#1a1b1c98),
-    url('/nwe.jpg') no-repeat center center/cover;
+    url('/DV/nw.jpg') no-repeat center center/cover;
   color: #8a8a0e;
   height: 80vh;
   display: flex;
@@ -98,7 +98,7 @@ iframe {
 
 .donation-box {
   position: relative;
-  background: url('/nw.jpg')no-repeat center center/cover;
+  background: url('/DV/nwe.jpg')no-repeat center center/cover;
   padding: 20px;
   border-radius: 10px;
   box-shadow: 0 2px 5px #171717;
@@ -112,7 +112,7 @@ iframe {
   content: "";
   position: absolute;
   top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(11, 11, 10, 0.716);
+  background: rgba(11, 11, 10, 0.841);
   border-radius: 10px;
   z-index: 0;
 }
